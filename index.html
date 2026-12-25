@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tânia Maria Joias e Semijoias</title>
+<meta name="claude:search" content="Site de loja de joias, semijoias, prata 925, ouro 18k e relógios. A pessoa vê as peças, abre fotos com zoom, monta uma sacola e envia o pedido pelo WhatsApp. Visual minimalista em violeta acinzentado e dourado, com um colar interativo na abertura e uma vitrine de coleção que muda com o scroll.">
+<meta name="description" content="Semijoias autorais, prata 925 e ouro 18k em Carlos Chagas, MG. Monte sua sacola e peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tânia Maria Joias e Semijoias">
+<meta property="og:description" content="Semijoias autorais, prata 925 e ouro 18k. Monte sua sacola e peça pelo WhatsApp.">
+<meta property="og:url" content="https://josueledo.github.io/tania-maria-acessorios/">
+<meta property="og:image" content="https://josueledo.github.io/tania-maria-acessorios/img/capa.jpg">
+<link rel="icon" href="img/monograma.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--violet:#5f5e70;--deep:#3b3a49;--ink:#2a2935;--mute:#65637a;--lilac:#e7e4ed;--line:#d9d6e1;--gold:#c8963e;--pale:#f6dda6;--paper:#fff;--pad:clamp(16px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Belleza,'Gill Sans',Optima,sans-serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px)}h3{font-size:22px}p{margin:0;text-wrap:pretty}
+img{display:block;width:100%}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:2px;background:var(--violet);color:#fff;text-decoration:none;font-weight:500;transition:background .25s}
+.btn:hover{background:var(--deep)}.btn.gold{background:var(--pale);color:var(--ink)}.btn.gold:hover{background:#fff}
+.btn.line{background:none;box-shadow:inset 0 0 0 1px currentColor;color:inherit}.btn.line:hover{background:#ffffff1a}
+@media(max-width:760px){html{scroll-padding-top:60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;color:#fff;background:var(--violet);box-shadow:0 1px 0 #ffffff00;transition:box-shadow .35s}
+.top.on{box-shadow:0 1px 0 #ffffff30}
+.top .wrap{display:flex;align-items:center;gap:34px;height:68px}
+.top img{width:auto;height:23px}.top nav{display:flex;gap:28px;margin-left:auto;font-size:16px}
+.top nav a{text-decoration:none;padding:10px 0;background:linear-gradient(var(--pale),var(--pale)) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size .35s}
+.top nav a:hover{background-size:100% 1px}
+.bagbtn{display:flex;align-items:center;gap:9px;min-height:44px;font-size:16px}
+.bagbtn b{display:grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:var(--pale);color:var(--ink);font-size:13px;font-weight:600;padding:0 6px}
+.bagbtn b.pop{animation:pop .5s}@keyframes pop{40%{transform:scale(1.5)}}
+@media(max-width:760px){.top nav{display:none}.bagbtn{margin-left:auto}.top .wrap{height:60px}}
+</style>
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Tânia Maria, início"><img src="img/nome.png" alt="Tânia Maria" width="754" height="99"></a>
+    <nav aria-label="Principal"><a href="#pecas">Peças</a><a href="#essence">Essence</a><a href="#prosperar">Prosperar</a><a href="#tania">Atendimento</a></nav>
+    <button class="bagbtn" data-bag type="button">Sacola <b id="count">0</b></button>
+  </div>
+</header>
+
+<main>
+<style>
+.hero{position:relative;margin-top:68px;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:1.12fr 1fr;height:calc(100svh - 68px);min-height:560px;max-height:960px;background:var(--violet);color:#fff;overflow:clip}
+.hero .say{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--pad) clamp(36px,7vh,76px) max(var(--pad),calc((100vw - 1360px)/2 + var(--pad)))}
+.hero h1{font-size:clamp(42px,5.7vw,88px);line-height:1;max-width:9.5em}
+.hero p{margin:18px 0 28px;max-width:34em;color:#eceaf2}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pic{overflow:clip;position:relative}.hero .pic img{height:112%;object-fit:cover;object-position:50% 20%;will-change:transform}
+#chain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#grab{position:absolute;left:-70px;top:-70px;width:140px;height:140px;touch-action:none;cursor:grab;border-radius:50%}#grab:active{cursor:grabbing}
+@media(max-width:760px){.hero{margin-top:60px;grid-template-columns:1fr;grid-template-rows:auto auto;height:auto;max-height:none;min-height:0}
+.hero .say{min-height:min(580px,70svh);padding:0 16px 30px}.hero .pic{height:118vw}.hero p{margin:14px 0 22px;font-size:16px}.acts .btn{flex:1 1 150px;padding:0 8px;white-space:nowrap}}
+</style>
+<section class="hero" id="inicio">
+  <div class="say" id="say">
+    <canvas id="chain" aria-hidden="true"></canvas>
+    <div id="grab" aria-hidden="true"></div>
+    <h1>Detalhes que eternizam momentos</h1>
+    <p>Semijoias autorais, prata 925 e ouro 18k. Escolha suas peças aqui e feche o pedido com a Tânia pelo WhatsApp.</p>
+    <div class="acts"><a class="btn gold" href="#pecas">Ver as peças</a><a class="btn line" data-wa href="https://wa.me/5533988220625">Falar no WhatsApp</a></div>
+  </div>
+  <div class="pic"><img id="heroimg" src="img/capa.jpg" alt="Modelo de perfil com brinco dourado, gargantilha, anel e bracelete da loja" fetchpriority="high"></div>
+</section>
+
+<style>
+.cat{padding-block:clamp(64px,9vw,120px)}
+.cat header{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:end;justify-content:space-between;margin-bottom:34px}
+.filters{display:flex;gap:4px 24px;flex-wrap:wrap}
+.filters button{min-height:44px;color:var(--mute);background:linear-gradient(var(--gold),var(--gold)) 0 calc(100% - 7px)/0 2px no-repeat;transition:background-size .35s,color .2s}
+.filters [aria-pressed=true]{color:var(--ink);background-size:100% 2px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 20px;grid-auto-flow:dense}
+.card{display:flex;flex-direction:column;text-align:left;position:relative}
+.card .ph{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:clip;background:var(--lilac)}
+.card img{height:100%;object-fit:cover;transform:translateY(var(--y,0)) scale(1.12);will-change:transform}
+.card .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(circle 190px at var(--mx,50%) var(--my,50%),#fff7dcd9,#fff0 70%);mix-blend-mode:soft-light;opacity:0;transition:opacity .4s}
+.card.lit .ph::after{opacity:1}
+.card.big{grid-column:span 2;grid-row:span 2}.card.big .ph{aspect-ratio:auto;flex:1}
+.card h3{margin-top:14px;font-size:21px}.card small{font-size:15px;color:var(--mute)}
+.card .open{position:absolute;inset:0;z-index:1}
+.card .foot{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.plus{position:relative;z-index:2;flex:none;width:44px;height:44px;margin:8px -8px 0 0;border-radius:50%;display:grid;place-items:center;transition:background .2s}
+.plus:hover{background:var(--lilac)}.plus svg{width:20px;transition:transform .35s}.plus.ok svg{transform:rotate(225deg)}.plus:not(.ok):hover svg{transform:rotate(90deg)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}.card.big{grid-row:auto}.card.big .ph{aspect-ratio:4/5;flex:none}.card h3{font-size:18px}.card small{font-size:14px;line-height:1.35;display:block}.filters{gap:0 20px}}
+</style>
+<section class="cat wrap" id="pecas">
+  <header><h2>As peças</h2><div class="filters" id="filters" role="group" aria-label="Filtrar peças"></div></header>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.ess{background:var(--lilac);height:430svh;position:relative}
+.stage{position:sticky;top:0;height:100svh;min-height:560px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,7vw,110px);align-items:center;padding-top:68px}
+.frame{position:relative;height:calc(100svh - 68px);aspect-ratio:922/1170;max-width:52vw;margin-left:calc(var(--pad)*-1)}
+.look{position:absolute;inset:0}.look img{height:100%;object-fit:cover}
+.dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center}
+.dot::before{content:"";width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--gold),0 2px 12px #0006;transition:transform .3s,background .3s}
+.dot::after{content:"";position:absolute;inset:9px;border-radius:50%;border:1px solid #fff;animation:ring 2.6s infinite}
+@keyframes ring{0%{transform:scale(.5);opacity:1}80%,100%{transform:scale(1.35);opacity:0}}
+.dot.sel::before{background:var(--gold);transform:scale(1.4)}
+.told{display:grid}.tell{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}.tell.now{visibility:visible;opacity:1}
+.tell p{margin:14px 0 24px;color:var(--mute);max-width:32em}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid #c9c5d6;max-width:520px}
+.rows li{display:flex;align-items:center;gap:14px;border-bottom:1px solid #c9c5d6;min-height:56px;padding-left:0;transition:padding .3s,background .3s}
+.rows li.sel{background:#fff;padding-left:14px}.rows .nm{flex:1;text-align:left;min-height:55px;padding:8px 0;line-height:1.35}.rows .nm small{color:var(--mute);font-size:15px}
+.rows .plus{margin:0}
+.prog{display:flex;gap:8px;margin-top:28px;max-width:520px}.prog i{flex:1;height:2px;background:#c9c5d6;position:relative}.prog i::after{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 0}
+@media(max-width:760px){.stage{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:60px 0 0;min-height:0}
+.frame{height:51svh;aspect-ratio:auto;width:100%;max-width:none;margin:0;flex:none}.look{left:50%;right:auto;height:100%;aspect-ratio:922/1170;transform:translateX(-50%)}
+.told{padding:16px 16px 0}.tell h2{font-size:28px}.tell p{display:none}.rows{margin-top:10px}.rows li{min-height:46px}.rows .nm{min-height:45px;font-size:16px;padding:4px 0}.rows .plus{height:44px}.prog{margin:auto 16px 18px;width:calc(100% - 32px)}}
+</style>
+<section class="ess" id="essence" aria-label="Coleção Essence">
+  <div class="stage wrap" id="stage">
+    <div class="frame" id="frame"></div>
+    <div><div class="told" id="told"></div></div>
+  </div>
+</section>
+
+<style>
+.pro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,7vw,110px);align-items:center;padding-block:clamp(64px,9vw,120px)}
+.pro .shot{position:relative}.pro p{margin:14px 0 26px;color:var(--mute);max-width:34em}
+@media(max-width:760px){.pro{grid-template-columns:1fr}}
+</style>
+<section class="pro wrap" id="prosperar">
+  <div><h2>Coleção Prosperar</h2><p>Coração cravejado, corrente dupla e argola com brilho. Leve o conjunto completo ou só a peça que faltava.</p><ul class="rows" id="prorows"></ul></div>
+  <div class="shot" id="proshot"><img src="img/prosperar.jpg" alt="Modelo com colar de coração cravejado, brincos, anéis e pulseiras da coleção Prosperar" loading="lazy"></div>
+</section>
+
+<style>
+.tan{background:var(--violet);color:#fff}
+.tan .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,7vw,110px);align-items:stretch;max-width:none;padding:0}
+.tan .por{overflow:clip;max-height:860px}.tan .por img{height:112%;object-fit:cover;object-position:50% 30%}
+.tan .txt{padding:clamp(48px,8vw,110px) max(var(--pad),calc((100vw - 1360px)/2 + var(--pad))) clamp(48px,8vw,110px) 0;align-self:center}
+.tan .txt>p{margin:20px 0 34px;max-width:33em;color:#eceaf2}
+.tan dl{margin:0 0 36px;display:grid;grid-template-columns:1fr 1fr;gap:24px 32px}.tan dt{font:400 22px/1.2 Belleza,sans-serif;color:var(--pale)}.tan dd{margin:4px 0 0;font-size:16px;color:#eceaf2}
+@media(max-width:760px){.tan .wrap{grid-template-columns:1fr;gap:0}.tan .por{height:115vw}.tan .txt{padding:44px 16px 56px}.tan dl{gap:22px 18px}.tan dt{font-size:20px}}
+</style>
+<section class="tan" id="tania"><div class="wrap">
+  <div class="por"><img data-drift src="img/tania.jpg" alt="Tânia Maria com colar de pérolas e brinco de argola" loading="lazy"></div>
+  <div class="txt"><h2>Quem atende você é a Tânia</h2>
+    <p>Conte a ocasião, o estilo e quanto quer investir. Ela mostra as opções, confirma tamanho e valor e combina a entrega com você.</p>
+    <dl><div><dt>Até 6x sem juros</dt><dd>Parcelamento combinado na conversa.</dd></div><div><dt>Atendimento em casa</dt><dd>Veja as peças de perto em Carlos Chagas.</dd></div><div><dt>Garantia nas peças</dt><dd>Relógios com 1 ano de garantia.</dd></div><div><dt>Peças personalizadas</dt><dd>Alianças e relicário com a sua foto.</dd></div></dl>
+    <a class="btn gold" data-wa href="https://wa.me/5533988220625">Falar com a Tânia</a></div>
+</div></section>
+
+<style>
+.end{padding-block:clamp(64px,9vw,120px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,7vw,110px);align-items:center}
+.end ol{margin:30px 0 34px;padding:0;list-style:none;display:grid;gap:20px}.end li{border-top:1px solid var(--line);padding-top:16px}.end li p{color:var(--mute);margin-top:4px}
+.end .im{overflow:clip;aspect-ratio:1/1.05}.end .im img{height:112%;object-fit:cover}
+footer{background:var(--deep);color:#eceaf2}footer .wrap{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:center;padding-block:48px}footer img{width:230px;height:auto}footer span{padding:9px 0}footer div div{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 30px;font-size:16px}footer a{display:inline-block;padding:9px 0}
+@media(max-width:760px){.end{grid-template-columns:1fr}.end .im{order:-1}footer div div{margin:0;flex-direction:column}}
+</style>
+<section class="end wrap">
+  <div><h2>Seu pedido em uma conversa</h2>
+    <ol><li><h3>Escolha</h3><p>Toque no + das peças que chamaram sua atenção.</p></li><li><h3>Envie</h3><p>A sacola vira uma mensagem pronta no WhatsApp.</p></li><li><h3>Combine</h3><p>A Tânia confirma valor, disponibilidade, pagamento e entrega.</p></li></ol>
+    <button class="btn" data-bag type="button">Abrir minha sacola</button></div>
+  <div class="im"><img data-drift src="img/capa2.jpg" alt="Modelo com brinco e anel de aros dourados e gargantilha trançada" loading="lazy"></div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="img/marca.png" alt="Tânia Maria Joias e Semijoias" width="754" height="150" loading="lazy">
+<div><a data-wa href="https://wa.me/5533988220625">WhatsApp (33) 98822-0625</a><a href="https://www.instagram.com/taniamariaacessorios/">@taniamariaacessorios</a><span>Carlos Chagas, MG</span></div></div></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:#fff;max-width:none;max-height:none}dialog::backdrop{background:#2a2935b3}
+.x{position:absolute;z-index:3;right:8px;top:8px;width:46px;height:46px;border-radius:50%;background:#fffffff0;display:grid;place-items:center}.x svg{width:18px}
+#item{width:min(1020px,calc(100vw - 32px));height:min(680px,calc(100svh - 32px));margin:auto;overflow:hidden}
+#item[open]{display:grid;grid-template-columns:1fr 1fr;animation:up .4s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(40px);opacity:0}}
+#zoom{overflow:hidden;cursor:zoom-in;background:var(--lilac);height:100%;width:100%;display:block}#zoom img{height:100%;object-fit:cover;transition:transform .35s;transform-origin:var(--ox,50%) var(--oy,50%);pointer-events:none}
+#zoom.in{cursor:zoom-out;touch-action:none}#zoom.in img{transform:scale(2.3)}
+.info{padding:56px 36px 32px;overflow:auto;display:flex;flex-direction:column}.info h2{font-size:34px}.info .d{margin:14px 0 22px;color:var(--mute)}
+fieldset{border:0;margin:0 0 22px;padding:0}legend{padding:0;margin-bottom:10px;font-weight:500}.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}.opts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.opts span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);font-size:16px}
+.opts input:checked+span{border-color:var(--violet);background:var(--violet);color:#fff}.opts input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.price{font:400 26px/1.2 Belleza,sans-serif;margin:auto 0 16px}.info .btn{width:100%}
+#bag{margin:0 0 0 auto;width:min(460px,100vw);height:100dvh}#bag[open]{display:flex;flex-direction:column;animation:side .4s cubic-bezier(.2,.8,.2,1)}@keyframes side{from{transform:translateX(100%)}}
+#bag h2{font-size:32px;padding:22px 24px 14px}#lines{flex:1;overflow:auto;padding:0 24px}
+.ln{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.ln img{height:88px;object-fit:cover}.ln small{display:block;color:var(--mute);font-size:15px;line-height:1.35}
+.qt{display:flex;align-items:center}.qt button{width:40px;height:44px;font-size:20px}.qt b{min-width:18px;text-align:center;font-weight:500}
+.send{padding:16px 24px 22px;border-top:1px solid var(--line);display:grid;gap:10px}.send label{font-size:15px;color:var(--mute)}.send input{width:100%;min-height:46px;border:1px solid var(--line);padding:0 12px;font-size:16px;color:var(--ink);background:#fff;border-radius:0}.send p{font-size:15px;color:var(--mute)}
+.none{padding:30px 0;color:var(--mute)}
+#toast{position:fixed;z-index:30;left:50%;bottom:20px;transform:translate(-50%,140%);visibility:hidden;background:var(--deep);color:#fff;display:flex;gap:18px;align-items:center;padding:4px 8px 4px 20px;width:max-content;max-width:calc(100vw - 32px);transition:transform .4s,visibility .4s}#toast.on{transform:translate(-50%,0);visibility:visible}#toast button{color:var(--pale);min-height:46px;padding:0 12px;white-space:nowrap}
+@media(max-width:760px){#item{width:100vw;height:94dvh;margin:auto 0 0}#item[open]{grid-template-columns:1fr;grid-template-rows:46% 1fr}.info{padding:22px 16px 18px}.info h2{font-size:28px}.info .d{margin:8px 0 16px}}
+</style>
+<dialog id="item" aria-labelledby="iname">
+  <button class="x" data-close type="button" aria-label="Fechar"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.4"><path d="M2 2l14 14M16 2L2 16"/></svg></button>
+  <button id="zoom" type="button" aria-label="Ampliar foto"><img id="iimg" alt=""></button>
+  <div class="info"><h2 id="iname"></h2><p class="d" id="idesc"></p><form id="iopts"></form><p class="price" id="iprice"></p><button class="btn" id="iadd" type="button">Adicionar à sacola</button></div>
+</dialog>
+<dialog id="bag" aria-labelledby="bagt">
+  <button class="x" data-close type="button" aria-label="Fechar"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.4"><path d="M2 2l14 14M16 2L2 16"/></svg></button>
+  <h2 id="bagt">Sua sacola</h2><div id="lines"></div>
+  <div class="send" id="send"><label for="nome">Seu nome<input id="nome" autocomplete="given-name"></label><label for="obs">Tamanho do anel, presente ou outra observação<input id="obs"></label>
+  <a class="btn" id="go" href="https://wa.me/5533988220625">Enviar pedido pelo WhatsApp</a><p>Você revisa a mensagem antes de enviar.</p></div>
+</dialog>
+<div id="toast" role="status"><span id="tmsg"></span><button type="button" data-bag>Ver sacola</button></div>
+
+<script>
+{
+const FONE='5533988220625';
+/* Catálogo: para pôr preço em uma peça, preencha "p" (ex.: p:'R$ 120,00'). */
+const P=[
+{id:'solitarios',n:'Conjunto solitários',c:['Semijoias'],d:'Cordão, brincos e anel com pedras transparentes que pegam a luz de todos os lados.',o:['Conjunto completo','Só o cordão','Só os brincos','Só o anel'],big:1},
+{id:'esferas',n:'Brincos de esferas',c:['Semijoias'],d:'Um buquê de esferas douradas. Marcante sozinho, sem precisar de mais nada.'},
+{id:'cristais',n:'Brincos com cristal',c:['Semijoias'],d:'Folha dourada plissada com cristal no centro, em três cores.',o:['Rubi','Esmeralda','Amarelo citrino'],l:'Cor do cristal'},
+{id:'verdes',n:'Conjunto pedra verde',c:['Prata 925'],d:'Colar e brincos em prata 925 com pedras verdes. Coração liso ou redondo contornado de zircônias.',o:['Liso','Com zircônia'],l:'Modelo',pp:['3x de R$ 74,00','3x de R$ 83,00']},
+{id:'bracelete',n:'Bracelete e brincos cravejados',c:['Semijoias'],d:'Dourado polido alternado com cravação. Os brincos repetem o brilho do bracelete.',o:['Conjunto completo','Só o bracelete','Só os brincos']},
+{id:'perolas',n:'Brincos de pérolas',c:['Semijoias'],d:'Quatro desenhos com pérola, do mais clássico ao mais cravejado.',o:['Topo cravejado','Meia pérola','Flor de cristais','Duas pérolas'],l:'Modelo'},
+{id:'ouro',n:'Solitário em ouro 18k',c:['Ouro 18k','Noivado'],d:'Anel solitário em ouro 18k com aro cravejado. Informe o tamanho na sacola.'},
+{id:'ondas',n:'Brincos e anel texturizados',c:['Semijoias'],d:'Dourado com superfície martelada, moderno e cheio de reflexos.',o:['Conjunto completo','Só os brincos','Só o anel']},
+{id:'earcuff',n:'Ear cuff e riviera',c:['Semijoias'],d:'Brinco ear cuff que acompanha a orelha e gargantilha riviera.',o:['As duas peças','Só o brinco ear cuff','Só a gargantilha'],big:1},
+{id:'flor',n:'Conjunto flor cravejada',c:['Semijoias'],d:'Colar e brincos em forma de flor. Vem na caixa da loja, pronto para presente.'},
+{id:'trevo',n:'Conjunto trevo',c:['Semijoias'],d:'Trevo de quatro folhas no colar e nos brincos, com brilho delicado.'},
+{id:'prata',n:'Solitário em prata 925',c:['Prata 925','Noivado'],d:'Anel solitário em prata 925 com aro cravejado. Informe o tamanho na sacola.'},
+{id:'malha',n:'Conjunto malha e flor',c:['Semijoias'],d:'Brinco, gargantilha e pulseira em malha dourada maleável.',o:['Conjunto completo','Só o brinco','Só a gargantilha','Só a pulseira']},
+{id:'aguamarinha',n:'Conjunto ponto de luz verde',c:['Semijoias'],d:'Pedra verde contornada de brilho, no colar e nos brincos.'},
+{id:'esfera',n:'Conjunto aro com esfera',c:['Semijoias'],d:'Aro rígido com esfera grande e brincos combinando.'},
+{id:'aliancas',n:'Alianças personalizadas',c:['Noivado'],d:'O par feito para vocês. Largura, acabamento, material e gravação são combinados na conversa.'},
+{id:'coracao',n:'Conjunto coração minimalista',c:['Semijoias'],d:'Corações dobrados, lisos e leves, no colar e nos brincos.'},
+{id:'relogios',n:'Relógios rosê',c:['Relógios'],d:'Relógios em tom rosê, à prova d’água e com 1 ano de garantia.',o:['Mostrador claro','Mostrador escuro','Digital'],l:'Modelo'}];
+const LOOKS=[
+{im:'elos',t:'Conjunto Elos',d:'Semijoia com zircônia e banho de ouro 18k. Os elos se repetem no colar, na pulseira e no anel.',h:[['Brinco triangular',52.6,24],['Colar Elos',39.6,58],['Anel Elos',22.5,78.5],['Pulseira Elos',56.5,84]]},
+{im:'esmeralda',t:'Cor em camadas',d:'Brinco com pedra verde, riviera colorida e uma corrente dourada para dar corpo.',h:[['Brinco com pedra verde',64,16],['Riviera colorida',49.7,57],['Corrente dourada',66,61.5],['Anel com pedra verde',27,94]]},
+{im:'riviera',t:'Riviera de lapidações',d:'Pedras de formatos diferentes no colar, com anel cravejado e pulseira de pontos de luz.',h:[['Colar riviera',60,25],['Anel cravejado',11.5,35.5],['Pulseira pontos de luz',65.6,85]]},
+{im:'coracoes',t:'Corações',d:'Anel de coração dobrado e pulseira que alterna o liso com o cravejado.',h:[['Anel coração',25,21.5],['Pulseira corações',70,73.5]]}];
+const PRO=[['Colar Prosperar',45.5,56,'3x de R$ 90,00'],['Pingente Prosperar',35.8,64.5,'3x de R$ 60,00'],['Brinco Prosperar',34.3,28,'3x de R$ 55,00']];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const PLUS='<svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 2v16M2 10h16"/></svg>';
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const priceOf=(p,i=0)=>p.pp?p.pp[i]:p.p||'Valor pelo WhatsApp';
+
+/* sacola */
+let bag=[];try{bag=(JSON.parse(localStorage.getItem('tm-sacola'))||[]).filter(b=>b&&b.k&&b.q>0)}catch{}
+try{$('#nome').value=localStorage.getItem('tm-nome')||'';$('#obs').value=localStorage.getItem('tm-obs')||''}catch{}
+function link(){
+  const l=bag.map(b=>`• ${b.q}x ${b.n}${b.o?` (${b.o})`:''}${b.p?`, ${b.p}`:''}`).join('\n');
+  const nome=$('#nome').value.trim(),obs=$('#obs').value.trim();
+  $('#go').href=`https://wa.me/${FONE}?text=`+encodeURIComponent(`Olá, Tânia! Vim pelo site e quero pedir:\n\n${l}\n${nome?`\nNome: ${nome}`:''}${obs?`\nObservação: ${obs}`:''}\n\nPode me confirmar valor, disponibilidade e entrega?`);
+}
+function draw(){
+  $('#count').textContent=bag.reduce((s,b)=>s+b.q,0);
+  $('#send').style.display=bag.length?'':'none';
+  const box=$('#lines');box.replaceChildren();
+  if(!bag.length){const p=document.createElement('p');p.className='none';p.textContent='Nenhuma peça ainda. Toque no + de uma peça para trazê-la para cá.';box.append(p)}
+  bag.forEach((b,i)=>{const d=document.createElement('div');d.className='ln';
+    d.innerHTML=`<img alt=""><div><span></span><small></small></div><div class="qt"><button type="button" aria-label="Diminuir">−</button><b></b><button type="button" aria-label="Aumentar">+</button></div>`;
+    d.querySelector('img').src=`img/${b.im}.jpg`;d.querySelector('span').textContent=b.n;d.querySelector('small').textContent=[b.o,b.p||'Valor pelo WhatsApp'].filter(Boolean).join(', ');d.querySelector('b').textContent=b.q;
+    const [m,p]=d.querySelectorAll('button');m.onclick=()=>{if(--b.q<1)bag.splice(i,1);save()};p.onclick=()=>{b.q++;save()};box.append(d)});
+  link();
+}
+function save(){try{localStorage.setItem('tm-sacola',JSON.stringify(bag))}catch{}draw()}
+let tt;
+function add(n,im,o='',p=''){
+  const k=n+'|'+o,f=bag.find(b=>b.k===k);f?f.q++:bag.push({k,n,im,o,p,q:1});save();
+  const c=$('#count');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');
+  $('#tmsg').textContent=`${n} na sacola`;$('#toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('#toast').classList.remove('on'),3200);
+}
+const ok=b=>{b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),900)};
+for(const id of['nome','obs'])$('#'+id).addEventListener('input',e=>{try{localStorage.setItem('tm-'+id,e.target.value)}catch{}link()});
+$$('[data-bag]').forEach(b=>b.onclick=()=>{$('#toast').classList.remove('on');draw();$('#bag').showModal()});
+$$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+$$('[data-wa]').forEach(a=>a.href=`https://wa.me/${FONE}?text=`+encodeURIComponent('Olá, Tânia! Vim pelo site e gostaria de ajuda para escolher uma peça.'));
+draw();
+
+/* catálogo */
+let cur='Todas';
+const cats=['Todas','Semijoias','Prata 925','Ouro 18k','Noivado','Relógios'];
+$('#filters').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}">${c}</button>`).join('');
+function grid(){
+  const L=P.filter(p=>cur==='Todas'||p.c.includes(cur));
+  $('#grid').innerHTML=L.map(p=>`<article class="card${p.big&&cur==='Todas'?' big':''}" data-id="${p.id}"><span class="ph"><img src="img/${p.id}.jpg" alt="${p.n}" loading="lazy"></span><div class="foot"><div><h3>${p.n}</h3><small>${p.pp?p.pp[0]:priceOf(p)}</small></div><button class="plus" type="button" aria-label="Adicionar ${p.n}">${PLUS}</button></div><button class="open" type="button" aria-label="Ver ${p.n}"></button></article>`).join('');
+  onScroll();
+}
+$('#filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.textContent;$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.startViewTransition&&!calm?document.startViewTransition(grid):grid()};
+$('#grid').onclick=e=>{const c=e.target.closest('.card');if(!c)return;const p=P.find(x=>x.id===c.dataset.id),pl=e.target.closest('.plus');
+  if(pl&&!p.o){add(p.n,p.id,'',p.p||'');ok(pl)}else show(p)};
+/* luz que segue o dedo ou o mouse */
+const lit=e=>{const c=e.target.closest?.('.card');$$('.card.lit').forEach(x=>x!==c&&x.classList.remove('lit'));if(!c)return;const r=c.querySelector('.ph').getBoundingClientRect();c.classList.add('lit');c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')};
+for(const t of['pointermove','pointerdown'])$('#grid').addEventListener(t,lit,{passive:true});
+$('#grid').addEventListener('pointerleave',()=>$$('.card.lit').forEach(x=>x.classList.remove('lit')));
+
+/* ficha da peça */
+let it;
+function show(p){
+  it=p;$('#iimg').src=`img/${p.id}.jpg`;$('#iimg').alt=p.n;$('#iname').textContent=p.n;$('#idesc').textContent=p.d;$('#zoom').classList.remove('in');
+  $('#iopts').innerHTML=p.o?`<fieldset><legend>${p.l||'O que você quer levar'}</legend><div class="opts">${p.o.map((o,i)=>`<label><input type="radio" name="o" value="${i}"${i?'':' checked'}><span>${o}</span></label>`).join('')}</div></fieldset>`:'';
+  $('#iprice').textContent=priceOf(p);$('#item').showModal();
+}
+const sel=()=>+(document.querySelector('#iopts input:checked')?.value||0);
+$('#iopts').onchange=()=>$('#iprice').textContent=priceOf(it,sel());
+$('#iadd').onclick=()=>{add(it.n,it.id,it.o?it.o[sel()]:'',it.pp?it.pp[sel()]:it.p||'');$('#item').close()};
+const org=e=>{const r=$('#zoom').getBoundingClientRect();$('#zoom').style.setProperty('--ox',clamp((e.clientX-r.left)/r.width)*100+'%');$('#zoom').style.setProperty('--oy',clamp((e.clientY-r.top)/r.height)*100+'%')};
+$('#zoom').onclick=e=>{if(e.detail)org(e);$('#zoom').classList.toggle('in')};$('#zoom').onpointermove=e=>{if($('#zoom').classList.contains('in'))org(e)};
+
+/* pontos e listas das coleções */
+const dots=h=>h.map(([n,x,y],i)=>`<button class="dot" type="button" data-i="${i}" style="left:${x}%;top:${y}%" aria-label="${n}"></button>`).join('');
+const rows=h=>h.map(([n,,,p],i)=>`<li data-i="${i}"><button class="nm" type="button">${n}${p?`<br><small>${p}</small>`:''}</button><button class="plus" type="button" aria-label="Adicionar ${n}">${PLUS}</button></li>`).join('');
+function wire(photo,list,h,im){
+  const pick=i=>{photo.querySelectorAll('.dot').forEach((d,j)=>d.classList.toggle('sel',i===j));list.querySelectorAll('li').forEach((d,j)=>d.classList.toggle('sel',i===j))};
+  photo.addEventListener('click',e=>{const d=e.target.closest('.dot');if(d)pick(+d.dataset.i)});
+  list.addEventListener('click',e=>{const l=e.target.closest('li');if(!l)return;const i=+l.dataset.i;pick(i);const b=e.target.closest('.plus');if(b){add(h[i][0],im,'',h[i][3]||'');ok(b)}});
+  list.addEventListener('pointerover',e=>{const l=e.target.closest('li');if(l&&e.pointerType==='mouse')pick(+l.dataset.i)});
+}
+$('#frame').innerHTML=LOOKS.map(l=>`<div class="look"><img src="img/${l.im}.jpg" alt="${l.t}, coleção Essence">${dots(l.h)}</div>`).join('');
+$('#told').innerHTML=LOOKS.map(l=>`<div class="tell"><h2>Essence: ${l.t}</h2><p>${l.d}</p><ul class="rows">${rows(l.h)}</ul></div>`).join('');
+$('#stage').insertAdjacentHTML('beforeend','');
+const pg=document.createElement('div');pg.className='prog';pg.innerHTML='<i></i>'.repeat(LOOKS.length);
+const placeP=()=>innerWidth>760?$('#told').parentNode.append(pg):$('#stage').append(pg);placeP();
+const looks=$$('.look'),tells=$$('.tell');LOOKS.forEach((l,i)=>wire(looks[i],tells[i],l.h,l.im));
+$('#prorows').innerHTML=rows(PRO);$('#proshot').insertAdjacentHTML('beforeend',dots(PRO));wire($('#proshot'),$('#prorows'),PRO,'prosperar');
+
+/* scroll */
+let last=scrollY,tick=0,kick=0;
+function onScroll(){
+  tick=0;const H=innerHeight,y=scrollY;kick+=clamp((y-last)*.05,-3,3);last=y;
+  $('#top').classList.toggle('on',y>40);
+  const e=$('#essence').getBoundingClientRect(),t=clamp(-e.top/(e.height-H))*LOOKS.length;
+  let now=0;looks.forEach((l,i)=>{let p=i?clamp((t-i+.3)/.45):1;if(calm)p=Math.round(p);l.style.clipPath=`inset(${(1-p)*100}% 0 0 0)`;l.style.visibility=p?'visible':'hidden';l.firstChild.style.transform=calm?'':`scale(${1+.12*(1-p)})`;if(p>.5)now=i});
+  tells.forEach((x,i)=>{x.classList.toggle('now',i===now);x.inert=i!==now});
+  [...pg.children].forEach((x,i)=>x.style.setProperty('--p',clamp(t-i)));
+  if(calm)return;
+  $('#heroimg').style.transform=`translateY(${-clamp(y/H)*10}%)`;
+  $$('.card .ph').forEach(x=>{const r=x.getBoundingClientRect();if(r.bottom>-50&&r.top<H+50)x.firstChild.style.setProperty('--y',((r.top+r.height/2)/H-.5)*-9+'%')});
+  $$('[data-drift]').forEach(x=>{const r=x.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<H)x.style.transform=`translateY(${-clamp((H-r.top)/(H+r.height))*10}%)`});
+}
+addEventListener('scroll',()=>{tick||=requestAnimationFrame(onScroll)},{passive:true});
+grid();
+
+/* colar da abertura: corrente com peso, balança com o scroll e com o toque */
+const cv=$('#chain'),g=cv.getContext('2d'),gr=$('#grab'),mono=new Image();mono.src='img/monograma.png';
+const N=61,M=30;let W,HH,pts,seg,mw,held=null,run=0,seen=true;
+function fit(){
+  const r=$('#say').getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;HH=r.height;cv.width=W*d;cv.height=HH*d;g.setTransform(d,0,0,d,0,0);
+  const free=$('.hero h1').offsetTop;mw=clamp(free*.27,58,118);
+  const x0=W*(W<600?.14:.16),x1=W*(W<600?.86:.8),deep=Math.max(90,free-mw*1.32-34),half=(x1-x0)/2;
+  seg=2*Math.hypot(half,deep+20)*1.012/(N-1);
+  pts=[...Array(N)].map((_,i)=>{const t=i/(N-1),x=x0+(x1-x0)*t,y=-20+(deep+20)*(1-Math.abs(2*t-1));return{x,y,px:x,py:y}});
+  for(let i=0;i<260;i++)step(.9);wake();
+}
+function step(fr=.988){
+  pts.forEach((p,i)=>{if(!i||i===N-1)return;const vx=(p.x-p.px)*fr,vy=(p.y-p.py)*fr;p.px=p.x;p.py=p.y;p.x+=vx;p.y+=vy+(i===M?.5:.22)});
+  if(held){const p=pts[M];p.x=held.x;p.y=held.y}
+  for(let k=0;k<24;k++)for(let i=0;i<N-1;i++){const a=pts[i],b=pts[i+1],dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy)||1,f=(l-seg)/l;
+    let wa=(!i)?0:(i===M?(held?0:.15):1),wb=(i+1===N-1)?0:(i+1===M?(held?0:.15):1);const s=wa+wb;if(!s)continue;a.x+=dx*f*wa/s;a.y+=dy*f*wa/s;b.x-=dx*f*wb/s;b.y-=dy*f*wb/s}
+}
+let ang=0,av=0;
+function paint(){
+  if(!pts)return;
+  g.clearRect(0,0,W,HH);
+  const gd=g.createLinearGradient(0,0,W,0);[[0,'#c9923a'],[.3,'#f3cf85'],[.5,'#fff0c4'],[.7,'#efc470'],[1,'#b98231']].forEach(c=>gd.addColorStop(...c));
+  g.strokeStyle=gd;g.fillStyle=gd;
+  /* elos com espaçamento fixo ao longo da curva */
+  let carry=0,n=0;const L=9;
+  for(let i=0;i<N-1;i++){const a=pts[i],b=pts[i+1],l=Math.hypot(b.x-a.x,b.y-a.y),th=Math.atan2(b.y-a.y,b.x-a.x);
+    for(let s=carry;s<l;s+=L,n++){const x=a.x+(b.x-a.x)*s/l,y=a.y+(b.y-a.y)*s/l;g.beginPath();if(n%2){g.lineWidth=1.5;g.ellipse(x,y,6.2,3.1,th,0,7)}else{g.lineWidth=2;g.ellipse(x,y,5.6,.7,th,0,7)}g.stroke();} carry=carry<l?carry+Math.ceil((l-carry)/L)*L-l:carry-l}
+  const p=pts[M];g.save();g.translate(p.x,p.y);g.rotate(ang);g.lineWidth=2;g.beginPath();g.ellipse(0,9,4.5,9,0,0,7);g.stroke();
+  const h=mw*240/244;if(mono.complete&&mono.naturalWidth){g.shadowColor='#23223040';g.shadowBlur=14;g.shadowOffsetY=6;g.drawImage(mono,-mw/2,15,mw,h)}g.restore();
+  gr.style.transform=`translate(${p.x}px,${p.y+h/2+10}px)`;
+}
+let still=0;
+function loop(){
+  run=0;if(!seen)return;
+  if(kick){for(let i=1;i<N-1;i++){pts[i].px-=kick*.25*Math.sin(i/N*3.14);pts[i].py+=kick*.35}kick=0;still=0}
+  step();const p=pts[M],vx=p.x-p.px;av+=(-ang*.02-vx*.0035);av*=.965;ang+=av;paint();
+  const m=Math.max(...pts.map(q=>Math.abs(q.x-q.px)+Math.abs(q.y-q.py)),Math.abs(av)*50);still=m<.03&&!held?still+1:0;
+  if(still<40)run=requestAnimationFrame(loop);
+}
+function wake(){still=0;if(calm){paint();return}run||=requestAnimationFrame(loop)}
+mono.onload=()=>paint();
+const at=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};let off;
+gr.onpointerdown=e=>{if(calm)return;gr.setPointerCapture(e.pointerId);const q=at(e);off={x:pts[M].x-q.x,y:pts[M].y-q.y};held={...pts[M]};wake()};
+gr.onpointermove=e=>{if(!held)return;const q=at(e);held={x:clamp(q.x+off.x,10,W-10),y:clamp(q.y+off.y,20,HH*.8)};wake()};
+gr.onpointerup=gr.onpointercancel=()=>{held=null;wake()};
+$('#say').addEventListener('pointermove',e=>{if(held||calm)return;const q=at(e);let hit=0;pts.forEach((p,i)=>{if(i&&i<N-1&&Math.hypot(p.x-q.x,p.y-q.y)<34){p.px-=clamp(e.movementX,-14,14)*.12;p.py-=clamp(e.movementY,-14,14)*.08;hit=1}});if(hit)wake()});
+addEventListener('scroll',()=>seen&&wake(),{passive:true});
+const eye=new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen)wake()});eye.observe(cv);
+let lw=0;const sz=new ResizeObserver(()=>{const w=$('#say').clientWidth;if(w!==lw){lw=w;fit();placeP();onScroll()}});sz.observe($('#say'));
+document.fonts?.ready.then(fit);
+if(!calm)setTimeout(()=>{kick=2.4;wake()},500);
+}
+</script>
+</body>
+</html>
